@@ -1,0 +1,111 @@
+.game-section {
+  width: 60vw;
+  height: auto;
+  font-family: "Hanken Grotesk", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-section {
+  text-align: center;
+}
+
+.header-section h1 {
+  color: white;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.header-section p {
+  color: #8e8e8e;
+}
+
+.status-section {
+  color: white;
+  width: 350px;
+  height: 50px;
+  padding: 2px;
+  background-color: #10a95b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem;
+}
+
+.status-section :nth-child(2) {
+  font-size: 12px;
+}
+
+.language-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+  max-width: 350px;
+  margin-bottom: 36px;
+}
+
+.chip {
+  padding: 4.5px;
+  margin: 1px;
+  border-radius: 2px;
+}
+
+.word {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  margin-bottom: 20px;
+}
+
+.word > span {
+  height: 40px;
+  width: 40px;
+  background-color: #323232;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.125rem;
+  border-bottom: 1px solid #f9f4da;
+  color: white;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.keyboard button {
+  height: 40px;
+  width: 40px;
+  margin: 0.2rem;
+  background-color: #fcba29;
+  border: 1px solid #d7d7d7;
+  border-radius: 3px;
+}
+
+.new-game-btn {
+  width: 40%;
+  height: auto;
+  background-color: #11b5e5;
+  border: 1px solid #d7d7d7;
+  padding: 0.3rem 1rem;
+  margin-block: 1rem;
+  display: flex;
+  justify-content: center;
+  border-radius: 3px;
+}
+
+button.incorrect {
+  background-color: #ec5d49;
+}
+
+button.correct {
+  background-color: #10a95b;
+}
